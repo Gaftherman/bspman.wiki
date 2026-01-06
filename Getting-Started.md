@@ -361,6 +361,6 @@ void deleteEntitiesByClass(string classname) {
 
 ## Next Steps
 
-- Explore the [API Reference](API-Reference.md) for all available functions
-- Check out [Example Scripts](Example-Scripts.md) for more complex examples
-- Read [Best Practices](Best-Practices.md) for writing maintainable scripts
+- Read the [Getting Started](https://github.com/Gaftherman/bspguy-angelscript-implementation/wiki/Getting-Started) guide for setup instructions
+- Explore the [API Reference](https://github.com/Gaftherman/bspguy-angelscript-implementation/wiki/API-Reference) for all available functions
+- Check out [Example Scripts](https://github.com/Gaftherman/bspguy-angelscript-implementation/wiki/Example-Scripts) for practical examples
