@@ -5,7 +5,7 @@ bspguy includes a powerful scripting system powered by [AngelScript](https://www
 ## Table of Contents
 
 - [Getting Started](https://github.com/Gaftherman/bspguy-angelscript-implementation/wiki/Getting-Started)
-- [API Reference](API-Reference.md)
+- [API Reference](https://github.com/Gaftherman/bspguy-angelscript-implementation/wiki/API-Reference)
 - [Example Scripts](Example-Scripts.md)
 - [Best Practices](Best-Practices.md)
 
@@ -75,5 +75,5 @@ void main() {
 ## Next Steps
 
 - Read the [Getting Started](https://github.com/Gaftherman/bspguy-angelscript-implementation/wiki/Getting-Started) guide for setup instructions
-- Explore the [API Reference](API-Reference.md) for all available functions
+- Explore the [API Reference](https://github.com/Gaftherman/bspguy-angelscript-implementation/wiki/API-Reference) for all available functions
 - Check out [Example Scripts](Example-Scripts.md) for practical examples
