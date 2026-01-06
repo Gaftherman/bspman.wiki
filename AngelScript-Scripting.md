@@ -7,7 +7,7 @@ bspguy includes a powerful scripting system powered by [AngelScript](https://www
 - [Getting Started](https://github.com/Gaftherman/bspguy-angelscript-implementation/wiki/Getting-Started)
 - [API Reference](https://github.com/Gaftherman/bspguy-angelscript-implementation/wiki/API-Reference)
 - [Example Scripts](https://github.com/Gaftherman/bspguy-angelscript-implementation/wiki/Example-Scripts)
-- [Best Practices](Best-Practices.md)
+- [Best Practices](https://github.com/Gaftherman/bspguy-angelscript-implementation/wiki/Best-Practices)
 
 ## Overview
 
